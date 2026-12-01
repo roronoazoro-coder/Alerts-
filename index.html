@@ -27,7 +27,7 @@ function run(){
  function show(){
   if(i>1000)return;
   document.getElementById("out").innerHTML+=
-  "<div class='alert'>⚠️ Unknown alerts"+i+"<br><small>message</small></div>";
+  "<div class='alert'>⚠️ Unknown alerts<br><small>message</small></div>";
   window.scrollTo({top:document.body.scrollHeight,behavior:"smooth"});
   i++;setTimeout(show,10);
  }
