@@ -22,12 +22,12 @@ small{color:#aaa}
 <script>
 function run(){
  document.getElementById("start").remove();
- document.getElementById("out").innerHTML="<h2>Unknown alerts</h2><small>Demo alerts</small>";
+ document.getElementById("out").innerHTML="<h2>trust yourself</h2><small> alerts</small>";
  let i=1;
  function show(){
-  if(i>10)return;
+  if(i>1000)return;
   document.getElementById("out").innerHTML+=
-  "<div class='alert'>⚠️ Unknown alerts #"+i+"<br><small>Demo prank message</small></div>";
+  "<div class='alert'>⚠️ Unknown alerts"+i+"<br><small>message</small></div>";
   i++;setTimeout(show,1200);
  }
  show();
