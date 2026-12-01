@@ -19,13 +19,15 @@ small{color:#aaa}
 <button onclick="run()">Allow</button>
 </div>
 <div id="out"></div>
+ <audio id="sound" src="scary.mp3"></audio>
 <script>
 function run(){
  document.getElementById("start").remove();
  document.getElementById("out").innerHTML="<h2>trust yourself✊</h2><small> alerts</small>";
  let i=1;
  function show(){
-  if(i>1000)return;
+  document.getElementById("sound").play();
+  if(i>50000)return;
   document.getElementById("out").innerHTML+=
   "<div class='alert'>⚠️ Unknown alerts<br><small>message</small></div>";
   window.scrollTo({top:document.body.scrollHeight,behavior:"smooth"});
